@@ -1,0 +1,56 @@
+from abc import ABC, abstractmethod
+
+class vehicle(ABC):
+    
+    def __init__(self, tires):
+        self.tires = tires
+        
+    @abstractmethod
+    def start(self):
+        pass
+    
+    
+    def display(self):
+        print("Vehicle with", self.tires, "tires")
+        
+class Bike(vehicle):
+    
+    def __init__(self, color):
+        super().__init__(2)
+        self.color = color
+        
+    def start(self):
+        print("Start with kick")
+        
+class Truck(vehicle):
+    
+    
+    def __init__(self):
+        super().__init__(3)
+        
+    def start(self):
+        print("self start")
+        
+class Car(vehicle):
+    
+    def __init__(self):
+        super().__init__(4)
+        
+    def start(self):
+        print("Start with key")
+        
+Bike = Bike("black")        
+Bike.start()        
+Bike.display()
+
+scooty =Truck()
+scooty.start()
+
+car = Car()
+car.start()
+        
+        
+        
+        
+        
+        
